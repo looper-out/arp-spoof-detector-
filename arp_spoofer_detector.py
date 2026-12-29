@@ -85,9 +85,6 @@ def arp_detector(packet):
 
     print(f"{sender_ip} ({sender_mac}) -> {receiver_ip} ({receiver_mac}) -> OP Code -> {op_code}")
 
-    # 0.0.0.0 is a device checking if an address is free, not a real owner
-    if sender_ip == "0.0.0.0":
-        return
 
     old_mac = ip_mac_table.get(sender_ip)
     if old_mac and old_mac != sender_mac:
