@@ -1,4 +1,4 @@
-# ARP Spoof Detector and Packet Capture (Linux only)
+# ARP Spoof Detector and Packet Capture (Linux based ... )
 
 ## What is this?
 A small Python and Scapy tool with two modes:
